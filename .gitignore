@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights and exported models
+*.pt
+*.onnx
+*.rknn
+*.whl
+
+# Dataset images / labels / caches
+bjmtr20260522_improved_improved_NG/data/obj_Train_data/
+bjmtr20260522_improved_improved_NG/data/obj_Validation_data/
+bjmtr20260522_improved_improved_NG/data/*.cache
+
+# Training outputs
+bjmtr20260522_improved_improved_NG/runs/
+bjmtr20260522_improved_improved_NG/best_rknn_model/

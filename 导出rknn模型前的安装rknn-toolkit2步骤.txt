@@ -1,0 +1,28 @@
+在Windows系统下安装wsl
+
+打开Windows PowerShell
+
+输入wsl
+
+安装miniconda
+1下载curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+2安装bash /XXX/Miniconda3-latest-Linux-x86_64.sh
+
+安装miniconda成功，重新打开Windows PowerShell+输入wsl
+
+用conda创建虚拟环境rknn_env（rknn-toolkit2只能兼容python3.6-3.12，此处选3.10举例）
+conda create -n rknn_env python=3.10
+
+conda activate rknn_env
+
+在rknn_env下，安装ultralytics包
+如果你的电脑有英伟达gpu，请输入conda install -c conda-forge ultralytics或conda install -c pytorch -c nvidia -c conda-forge pytorch torchvision pytorch-cuda=12.1 ultralytics或pip install -U ultralytics
+如果你的电脑无英伟达gpu，pip install torch==2.4.0+cpu torchvision==0.19.0+cpu --extra-index-url https://download.pytorch.org/whl/cpu，再pip install ultralytics
+
+安装rknn-toolkit2
+1下载https://github.com/airockchip/rknn-toolkit2的rknn-toolkit2/packages/x86_64/rknn_toolkit2-2.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl到当前文件夹（以python3.10对应的rknn_toolkit2为例）
+2安装rknn-toolkit2：输入pip install rknn_toolkit2-2.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl（以python3.10对应的rknn_toolkit2为例）
+
+cd到export.py所在文件夹
+
+运行export.py
